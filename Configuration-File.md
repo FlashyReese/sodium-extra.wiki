@@ -22,5 +22,5 @@ mixin.sodium.resolution=false # Disables resolution slider as it conflicts other
 
 # Configuration options
 
-This list of options is not updated very frequently and might be outdated. For an updated list of options, check https://github.com/FlashyReese/sodium-extra-fabric/blob/1.18.x/dev/src/main/java/me/flashyreese/mods/sodiumextra/mixin/SodiumExtraMixinConfigPlugin.java.
+This list of options is not updated very frequently and might be outdated. For an updated list of options, check https://github.com/FlashyReese/sodium-extra-fabric/blob/1.19.x/dev/src/main/java/me/flashyreese/mods/sodiumextra/mixin/SodiumExtraMixinConfigPlugin.java.
 
