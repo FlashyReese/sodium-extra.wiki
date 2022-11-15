@@ -1,1 +1,37 @@
-Work in progress! :( Come back later.
+# Internal Sodium changes
+- [[Vanilla parity](https://github.com/CaffeineMC/sodium-fabric/issues/46)] Adds `Distortion Effects` and `FOV Effects` sliders to the `Quality` page.
+- [[Vanilla parity](https://github.com/CaffeineMC/sodium-fabric/issues/46)] Adds `Fullscreen Resolution` slider to the `General` page.
+- [[Requested feature in Sodium](https://github.com/CaffeineMC/sodium-fabric/issues/1450#issuecomment-1236396449)] Adds `Use Linear Flat Color Blender` toggle, this allows smooth blending not to be applied on block faces but still blend across multiple blocks.
+- [UI/UX] Adds scrollable pages for Sodium's menu; mostly to accommodate large pages that Sodium Extra adds.
+- [[Removed feature in Sodium](https://github.com/CaffeineMC/sodium-fabric/pull/1194)] Adds `Adaptive VSync` this will replace the VSync control if the user's machine supports it.
+- [Old Feature] Adds `Use Fast Random` to allow users to toggle since Fast Random is enabled by default and has block rotation changes.
+- [Old Patch] Fixes hardcode GUI scale slider for older versions.
+
+# Sodium Extra Features
+- Animation toggles (water, lava, fire, portals, block animations, and sculk sensors)
+- Particle toggles (dynamically add toggles for particles, this will also add particle toggles from other mods that implement new particles. A list of Minecraft particles can be found [here](https://minecraft.fandom.com/wiki/Particles).)
+- Details Settings
+    - Sky toggle
+    - Stars toggle
+    - Sun & Moon toggle
+    - Weather toggle
+    - Biome colors toggle
+    - Sky colors toggle
+- Render
+    - Fog toggles adds per dimension toggles if enabled, otherwise it fallbacks to a single fog slider.
+    - Fog start multiplier adds a multiplier where the fog will begin to render.
+    - Use Linear Flat Color Blender
+    - Light Updates, light updates won't be processed. This feature is primarily used for large redstone contraptions. This shouldn't be disabled unless you know what you are doing.
+    - Static Entity Rendering toggles (Item Frame, Armor Stand, Paintings)
+    - Beacon beam toggle
+    - Enchanting table book rotation toggle
+    - Piston extending animations toggle
+    - Item frame name tags toggle
+    - Player name tags toggle
+- Extras
+    - Reduce Resolution on macOS - Uses half the resolution on retina displays.
+    - FPS and Coordinates toggle with configuration
+    - Cloud height
+    - Toasts notifications - Stop those pesky punch wood notifications when you generate a new world.
+    - Instant Sneak - Don't lerp camera when sneaking.
+    - Prevent shaders  - Prevent vanilla shaders from loading. Ex. distorted view when spectating a spider's point of view.
