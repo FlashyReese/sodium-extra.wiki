@@ -33,5 +33,10 @@
     - FPS and Coordinates toggle with configuration
     - Cloud height
     - Toasts notifications - Stop those pesky punch wood notifications when you generate a new world.
+        - Advancement toasts - Stop advancement toasts.
+        - Recipe toasts - Stop recipe toasts.
+        - System toasts - Stop system toasts.
+        - Tutorial toasts - Stop tutorial toasts.
     - Instant Sneak - Don't lerp camera when sneaking.
-    - Prevent shaders  - Prevent vanilla shaders from loading. Ex. distorted view when spectating a spider's point of view.
+    - Prevent shaders - Prevent vanilla shaders from loading. Ex. distorted view when spectating a spider's point of view.
+    - Steady Debug Hud - Refreshes the debug hud at a certain pace, configured by Steady Debug Hud Refresh Rate rather than vanilla's unlimited.
