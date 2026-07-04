@@ -1,4 +1,4 @@
-Sodium Extra makes use of the [Java properties format](https://docs.oracle.com/cd/E23095_01/Platform.93/ATGProgGuide/html/s0204propertiesfileformat01.html) for its configuration file. If the configuration file does not exist during game start-up, a blank file with a comment to this page will be created. 
+Sodium Extra makes use of the [Java properties format](https://docs.oracle.com/cd/E23095_01/Platform.93/ATGProgGuide/html/s0204propertiesfileformat01.html) for its configuration file. If the configuration file does not exist during game start-up, a blank file with a comment to this page will be created.
 
 This configuration file defines ***overrides*** for options in Sodium Extra, and as such, a blank file is perfectly normal! It simply means that you'd like to use all the default values.
 
@@ -23,4 +23,3 @@ mixin.sodium.resolution=false # Disables resolution slider as it conflicts other
 # Configuration options
 
 This list of options is not updated very frequently and might be outdated. For an updated list of options, check https://github.com/FlashyReese/sodium-extra-fabric/blob/1.19.x/dev/src/main/java/me/flashyreese/mods/sodiumextra/mixin/SodiumExtraMixinConfigPlugin.java.
-
