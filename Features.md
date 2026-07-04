@@ -18,8 +18,8 @@
     - Biome colors toggle
     - Sky colors toggle
 - Render
-    - Fog toggles adds per dimension toggles if enabled, otherwise it fallbacks to a single fog slider.
-    - Fog start multiplier adds a multiplier where the fog will begin to render.
+    - [[Advanced Fog|Advanced-Fog]] controls atmospheric terrain fog distance, fog start, fog shape, sky fog, cloud fog, and per-dimension fog distances.
+    - [[Protected Gameplay Fog|Protected-Gameplay-Fog]] controls blindness, darkness, lava, powder snow, and water fog when local play or server policy allows it.
     - Use Linear Flat Color Blender
     - Light Updates, light updates won't be processed. This feature is primarily used for large redstone contraptions. This shouldn't be disabled unless you know what you are doing.
     - Static Entity Rendering toggles (Item Frame, Armor Stand, Paintings)
