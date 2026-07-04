@@ -1,6 +1,6 @@
 # Server Policies
 
-Sodium Extra keeps gameplay-affecting fog controls disabled on normal multiplayer servers unless the server explicitly authorizes them. Authorization is handled through [Greenlight](https://modrinth.com/mod/greenlight) policies in a required server resource pack.
+Sodium Extra keeps gameplay-affecting fog controls disabled on normal multiplayer servers unless the server explicitly authorizes them. Authorization is handled through [Greenlight](https://modrinth.com/mod/greenlight) policies in a server resource pack.
 
 Clients must have [Greenlight](https://modrinth.com/mod/greenlight) installed for these policies to be read. Sodium Extra bundles the [Greenlight](https://modrinth.com/mod/greenlight) API so missing it fails closed: protected gameplay fog stays unavailable on normal multiplayer servers.
 
@@ -15,10 +15,10 @@ No server-side mod is required.
 assets/sodium-extra/client_features/v1/protected_gameplay_fog.json
 ```
 
-3. Host the pack as your required server resource pack.
-4. Set `require-resource-pack=true` in `server.properties`.
+3. Host the pack as your server resource pack.
+4. Optionally set `require-resource-pack=true` in `server.properties` if your server wants to require the pack.
 
-[Greenlight](https://modrinth.com/mod/greenlight) only trusts required server resource packs. Local packs, optional server packs, world packs, and built-in packs do not grant policies.
+[Greenlight](https://modrinth.com/mod/greenlight) trusts selected resource packs that Minecraft marks as coming from the current server. Local packs, world packs, built-in packs, and files copied into the client by hand do not grant policies. If a player declines, removes, or fails to load an optional server pack, protected gameplay fog stays denied/vanilla.
 
 ## Policy file
 
@@ -30,25 +30,21 @@ assets/sodium-extra/client_features/v1/protected_gameplay_fog.json
   "settings_version": 1,
   "settings": {
     "blindness": {
-      "enabled": true,
-      "max_distance_blocks": 16,
-      "allow_off": false
+      "enabled": false
     },
     "darkness": {
-      "enabled": true,
-      "max_distance_blocks": 24,
-      "allow_off": false
+      "enabled": false
     },
     "lava": {
-      "enabled": false
+      "enabled": true,
+      "max_distance_blocks": 256,
+      "allow_off": true
     },
     "powder_snow": {
       "enabled": false
     },
     "water": {
-      "enabled": true,
-      "max_distance_blocks": 96,
-      "allow_off": true
+      "enabled": false
     }
   }
 }
@@ -62,7 +58,7 @@ assets/sodium-extra/client_features/v1/protected_gameplay_fog.json
 - `settings_version`: Optional, default `1`. Sodium Extra currently supports `1`.
 - `settings`: Optional object. Missing fog rules deny that fog type.
 
-Unknown or malformed policy files are ignored. Unsupported `settings_version` values deny the feature.
+Malformed policy files fail closed. Unsupported `settings_version` values deny the feature.
 
 ## Protected fog rules
 
