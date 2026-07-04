@@ -1,14 +1,14 @@
 # Server Policies
 
-Sodium Extra keeps gameplay-affecting fog controls disabled on normal multiplayer servers unless the server explicitly authorizes them. Authorization is handled through Greenlight policies in a required server resource pack.
+Sodium Extra keeps gameplay-affecting fog controls disabled on normal multiplayer servers unless the server explicitly authorizes them. Authorization is handled through [Greenlight](https://modrinth.com/mod/greenlight) policies in a required server resource pack.
 
-Clients must have Greenlight installed for these policies to be read. Sodium Extra bundles the Greenlight API so missing Greenlight fails closed: protected gameplay fog stays unavailable on normal multiplayer servers.
+Clients must have [Greenlight](https://modrinth.com/mod/greenlight) installed for these policies to be read. Sodium Extra bundles the [Greenlight](https://modrinth.com/mod/greenlight) API so missing it fails closed: protected gameplay fog stays unavailable on normal multiplayer servers.
 
 No server-side mod is required.
 
 ## Setup
 
-1. Ask players to install Sodium Extra and Greenlight.
+1. Ask players to install Sodium Extra and [Greenlight](https://modrinth.com/mod/greenlight).
 2. Put the policy file in your server resource pack at:
 
 ```text
@@ -18,7 +18,7 @@ assets/sodium-extra/client_features/v1/protected_gameplay_fog.json
 3. Host the pack as your required server resource pack.
 4. Set `require-resource-pack=true` in `server.properties`.
 
-Greenlight only trusts required server resource packs. Local packs, optional server packs, world packs, and built-in packs do not grant policies.
+[Greenlight](https://modrinth.com/mod/greenlight) only trusts required server resource packs. Local packs, optional server packs, world packs, and built-in packs do not grant policies.
 
 ## Policy file
 
@@ -89,6 +89,6 @@ The policy only authorizes and bounds the player's own Sodium Extra settings. It
 - Local `Off` is honored only when `allow_off` is `true`.
 - If `allow_off` is `false`, local `Off` becomes `max_distance_blocks`; if that maximum is `0`, the result is vanilla.
 
-Private singleplayer worlds and LAN worlds with cheats enabled continue to allow the player's local protected fog settings without a Greenlight policy.
+Private singleplayer worlds and LAN worlds with cheats enabled continue to allow the player's local protected fog settings without a [Greenlight](https://modrinth.com/mod/greenlight) policy.
 
 This is an authorization signal for honest clients, not an anti-cheat system.

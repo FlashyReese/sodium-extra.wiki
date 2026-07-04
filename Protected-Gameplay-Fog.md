@@ -21,11 +21,11 @@ On normal multiplayer servers, protected gameplay fog stays vanilla by default.
 To use it on a multiplayer server:
 
 1. Install Sodium Extra.
-2. Install Greenlight.
+2. Install [Greenlight](https://modrinth.com/mod/greenlight).
 3. Join a server that authorizes Sodium Extra's protected gameplay fog feature.
 4. Enable `Protected Gameplay Fog` in Sodium Extra and choose your local fog values.
 
-If Greenlight is not installed, or the server does not authorize the feature, Sodium Extra fails closed and protected gameplay fog stays vanilla.
+If [Greenlight](https://modrinth.com/mod/greenlight) is not installed, or the server does not authorize the feature, Sodium Extra fails closed and protected gameplay fog stays vanilla.
 
 ## Server limits
 
